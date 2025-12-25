@@ -1,8 +1,0 @@
-# Large/generated
-edge/*.pt
-videos/
-cloud/s3/
-node_modules/
-.venv/
-.env
-*.mp4
